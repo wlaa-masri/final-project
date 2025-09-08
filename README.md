@@ -1,3 +1,3 @@
 
 ## YOUTUBE LINK "مناقشة"
-- **(https://op.gg)](https://youtu.be/P5BESb6Szv8)**
+- **(https://youtu.be/P5BESb6Szv8)**
